@@ -6,7 +6,7 @@
 /*   By: clrenaul <clrenaul@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 10:35:35 by clrenaul          #+#    #+#             */
-/*   Updated: 2026/11/18 16:24:38 by clrenaul         ###   ########.fr       */
+/*   Updated: 2026/12/01 13:14:18 by clrenaul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,10 +15,8 @@
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
-	size_t	i;
 	void	*res;
 
-	i = 0;
 	if (size > 0)
 	{
 		if (nmemb > ((size_t) - 1) / size)
